@@ -1,7 +1,7 @@
 USE vetcareDB;
 
 
--- CARGA INICIAL: ENDEREÇAMENTO (Estados -> Cidades -> CEPs)
+-- CARGA INICIAL: ENDEREÇAMENTO (Estados -> Cidades -> CEPs).
 
 INSERT INTO estados (id_estado, nome_estado, uf) VALUES
 (1, 'São Paulo', 'SP'),
