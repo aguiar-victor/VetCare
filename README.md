@@ -75,7 +75,7 @@ Isolamento de parentesco: Movido para tutores_pets porque o vínculo não é uma
 
 Modelo Entidade-Relacionamento (MER)
 
-5.1. Representação Textual (DER Conceitual)
+Representação Textual (DER Conceitual)
 
 ESTADO (1,1) ------ (0,n) CIDADE
 Um estado possui várias cidades; cada cidade pertence a um único estado.
